@@ -20,3 +20,4 @@ cabal install
  
 Please note that this work is in progress, and there are even fewer guarantees than usual. I strongly suggest you do not apply refactorings to any code you care about, unless you have a version control system backing you up and you commit often.
 
+There is also a Google+ community called HaRe, at https://plus.google.com/u/0/communities/116266567145785623821
