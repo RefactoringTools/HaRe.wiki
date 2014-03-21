@@ -24,5 +24,6 @@ Current refactorings supported are
 
 The effort to date has been to get the basic internal architecture solid, so that it can be used to port the balance of the refactorings from the original. This point has basically been reached, and more refactorings will be coming.
 
+A first pass vim integration can be found at <https://github.com/dag/vim-hare>
 
 There is also a Google+ community called HaRe, at https://plus.google.com/u/0/communities/116266567145785623821
